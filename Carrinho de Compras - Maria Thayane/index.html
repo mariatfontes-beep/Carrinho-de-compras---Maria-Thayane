@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho de Compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛍️ Catálogo / By Thayane</h1>
+    <button id="verCarrinho">🛒 Ver Carrinho (<span id="contador">0</span>)</button>
+  </header>
+
+  <main id="catalogo" class="catalogo"></main>
+
+  <section id="carrinhoModal" class="modal">
+    <div class="modal-content">
+      <span id="fechar">&times;</span>
+      <h2>🛒 Seu Carrinho</h2>
+      <ul id="listaCarrinho"></ul>
+      <p id="total">Total: R$0,00</p>
+
+      <h3>🚚 Calcular Entrega</h3>
+      <input type="text" id="cep" placeholder="Digite seu CEP">
+      <button id="buscarCEP">Buscar</button>
+      <div id="endereco"></div>
+
+      <div id="mapa" style="height:300px;margin-top:10px;"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</body>
+</html>
